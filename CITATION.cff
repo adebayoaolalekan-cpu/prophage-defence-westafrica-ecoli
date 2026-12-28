@@ -15,8 +15,8 @@ authors:
     given-names: Abass Adebayo
     affiliation: "Lagos State University of Education, Lagos, Nigeria"
 license: MIT
-version: "1.0.0"
-date-released: "2026-11-25"
+version: "1.0.1"
+date-released: "2026-12-28"
 keywords:
   - prophage
   - anti-phage defence systems
