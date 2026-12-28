@@ -33,7 +33,7 @@ versions:
   bakta: "1.10.4"
   poppunk: "2.7.5"
   seqkit: "2.9.0"
-  independent_predictor: "PIDE 1.0.0"
+  independent_predictor: "PhiSpy 4.2.21"
 
 # --- prophage identification ------------------------------------------------
 genomad:
@@ -54,7 +54,7 @@ genomad:
 # table. The placeholders {input}, {outdir} and {threads} are substituted.
 # Leaving the default in place and running the workflow will fail loudly rather
 # than running a guessed command.
-independent_predictor: "pide"            # pide | phispy
+independent_predictor: "phispy"            # pide | phispy
 pide:
   command: "PLEASE_SET_pide.command_IN_config.yaml"
   gpu: true
