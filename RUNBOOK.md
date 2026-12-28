@@ -67,8 +67,16 @@ something is wrong with the sample sheet and you should stop and find out
 what before spending the compute.
 
 ```bash
-python3 -I tests/test_chain.py
+conda env create -f envs/stats.yaml -n pilot-stats   # once
+conda run -n pilot-stats python3 -I tests/test_chain.py
 ```
+
+Run it inside that environment, not the Snakemake one. The test drives the
+chain end to end, which reaches scripts/dispersion.py, and that imports
+statsmodels. envs/stats.yaml is the environment the workflow gives the
+dispersion rule at run time, so it is the one that has it. A bare
+`python3 tests/test_chain.py` fails on the import rather than on anything
+the test is checking.
 
 Forty-four checks on the coordinate arithmetic between prediction, flanked
 extraction and boundary refinement. A silent error there corrupts every
