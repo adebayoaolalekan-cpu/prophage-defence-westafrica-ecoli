@@ -8,8 +8,10 @@
 #
 #   bash scripts/setup_databases.sh /data/db
 #
-# Needs roughly 90 GB free and a few hours on a reasonable connection. Bakta's
-# light database is the large one. Re-running skips anything already present.
+# Needs roughly 90 GB of free disk once everything is unpacked. The download
+# itself is smaller, on the order of 15 to 20 GB, because every database
+# arrives compressed. Allow a few hours on a reasonable connection.
+# Re-running skips anything already present.
 
 set -euo pipefail
 

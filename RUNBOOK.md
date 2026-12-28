@@ -41,7 +41,15 @@ registered protocol.
 bash scripts/setup_databases.sh /data/db
 ```
 
-About 90 GB and a few hours. Re-running skips what is already there.
+Roughly 90 GB of free disk once everything is unpacked, and on the order of
+15 to 20 GB of download, because every database arrives compressed and
+expands on disk. Allow a few hours on a reasonable connection. Re-running
+skips what is already there, so an interrupted download costs you only the
+piece that failed.
+
+The thirteen conda environments are a separate download on top of that one.
+Snakemake builds them on the first run rather than this script, which is the
+part people forget when they budget bandwidth.
 
 When it finishes it writes `/data/db/installed_versions.txt`. Copy those
 versions into the `versions` block of `config/config.yaml` and point the
