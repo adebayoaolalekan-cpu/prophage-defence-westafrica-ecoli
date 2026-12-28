@@ -1,12 +1,8 @@
-# Declarations for BMC Genomics
-
-Final. Both DOIs are live and filled in below.
+# Data and code availability
 
 Preregistration: https://doi.org/10.17605/OSF.IO/FXMEQ
 Software and data deposit: https://doi.org/10.5281/zenodo.25703057
 Repository: https://github.com/adebayoaolalekan-cpu/prophage-defence-westafrica-ecoli
-
-Funding and author contributions are the only fields left to complete.
 
 ---
 
@@ -70,15 +66,6 @@ Any restrictions to use by non-academics: none.
 
 The author declares no competing interests.
 
-## Funding
-
-[State the funding or declare that no funding was received.]
-
-## Authors' contributions
-
-[Single-author study: state that the author designed the study, carried out the
-analysis and wrote the manuscript.]
-
 ## Ethics approval and consent to participate
 
 Not applicable. The study analyses genome assemblies and metadata already
@@ -92,30 +79,41 @@ Not applicable.
 
 ---
 
-# Shorter version, for a journal that wants one paragraph
+## Single-paragraph version
 
 All data are publicly available. Genome assemblies and metadata were retrieved
 from the European Nucleotide Archive Portal API and reconciled against NCBI
 Datasets and Entrez E-utilities on 25 November 2026. The full accession list,
 the analysis workflow and the study protocol are deposited at Zenodo
-(https://doi.org/10.5281/zenodo.25703057) under the MIT License for software and CC0 for
-data. The protocol was registered before any genomic analysis at
+(https://doi.org/10.5281/zenodo.25703057) under the MIT License for software
+and CC0 for data. The protocol was registered before any genomic analysis at
 https://doi.org/10.17605/OSF.IO/FXMEQ.
 
 ---
 
-# A note on two things reviewers may ask
+## The two DOIs
 
-The registration DOI and the Zenodo DOI point at the same study and should both
-appear. Cite the version DOI 10.5281/zenodo.25703057 rather than the concept DOI
-10.5281/zenodo.24540846, because the version DOI resolves to the exact code that
-produced the results while the concept DOI follows later releases. An earlier version, v1.0.0 at 10.5281/zenodo.24540847, is superseded. It pinned a DIAMOND release that CheckM2 1.0.2 cannot read its own reference database with, and the v1.0.1 release corrects that pin. No analysis parameter, selection table or decision rule differs between the two, and the checksums recorded in the registered protocol verify against both. The registration fixes the design and the decision rules. The Zenodo
-deposit holds the artefacts those rules operate on, and its checksums are
-recorded inside the registered protocol, so a reader can confirm that the
-deposited genome set is the one the registration describes.
+The registration DOI and the deposit DOI identify the same study and both
+belong in a citation. The version DOI 10.5281/zenodo.25703057 resolves to the
+exact code that produced the results. The concept DOI 10.5281/zenodo.24540846
+follows later releases instead, so the version DOI is the one to cite alongside
+a specific set of results.
+
+An earlier version, v1.0.0 at 10.5281/zenodo.24540847, is superseded. It pinned
+a DIAMOND release that CheckM2 1.0.2 cannot read its own reference database
+with, and v1.0.1 corrects that pin. No analysis parameter, selection table or
+decision rule differs between the two, and the checksums recorded in the
+registered protocol verify against both.
+
+The registration fixes the design and the decision rules. The deposit holds the
+artefacts those rules operate on, and its checksums are recorded inside the
+registered protocol, so a reader can confirm that the deposited genome set is
+the one the registration describes.
+
+## Ordering of the registration and the deposit
 
 The deposit postdates the registration by hours rather than preceding it. That
-ordering is deliberate and is explained in the protocol: the pilot's inference
+ordering is deliberate and is explained in the protocol. The pilot's inference
 block is a subset of the primary inference set, so running it before
 registering would have exposed the primary contrast on roughly half the genomes
 it is later tested on. Nothing in the deposit contains a result. At the time of
